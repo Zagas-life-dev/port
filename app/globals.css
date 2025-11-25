@@ -1,0 +1,185 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #3b82f6;
+  --accent-color: #10b981;
+  --font-family: "Inter";
+  --color-primary: #3b82f6;
+  --color-accent: #10b981;
+  --tw-color-primary: #3b82f6;
+  --tw-color-accent: #10b981;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-family), system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-primary-custom {
+    color: var(--primary-color) !important;
+  }
+
+  .bg-primary-custom {
+    background-color: var(--primary-color) !important;
+  }
+
+  .text-accent-custom {
+    color: var(--accent-color) !important;
+  }
+
+  .bg-accent-custom {
+    background-color: var(--accent-color) !important;
+  }
+
+  .border-primary-custom {
+    border-color: var(--primary-color) !important;
+  }
+
+  .border-accent-custom {
+    border-color: var(--accent-color) !important;
+  }
+
+  /* Dynamic theme colors */
+  .theme-primary {
+    color: var(--primary-color);
+  }
+
+  .theme-primary-bg {
+    background-color: var(--primary-color);
+  }
+
+  .theme-accent {
+    color: var(--accent-color);
+  }
+
+  .theme-accent-bg {
+    background-color: var(--accent-color);
+  }
+
+  .theme-primary-border {
+    border-color: var(--primary-color);
+  }
+
+  .theme-accent-border {
+    border-color: var(--accent-color);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animation for loading states */
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Color picker enhancements */
+input[type="color"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+}
+
+input[type="color"]::-webkit-color-swatch {
+  border: none;
+  border-radius: 8px;
+}
+
+input[type="color"]::-moz-color-swatch {
+  border: none;
+  border-radius: 8px;
+}
+
+/* Enhanced animations for color transitions */
+.color-transition {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Improved focus states for accessibility */
+.color-picker-button:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* Custom scrollbar for popover content */
+.popover-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.popover-content::-webkit-scrollbar-track {
+  background: #f8f9fa;
+  border-radius: 3px;
+}
+
+.popover-content::-webkit-scrollbar-thumb {
+  background: #dee2e6;
+  border-radius: 3px;
+}
+
+.popover-content::-webkit-scrollbar-thumb:hover {
+  background: #adb5bd;
+}
+
+/* Dynamic theme application */
+.dynamic-theme-primary {
+  color: var(--primary-color);
+}
+
+.dynamic-theme-primary-bg {
+  background-color: var(--primary-color);
+}
+
+.dynamic-theme-accent {
+  color: var(--accent-color);
+}
+
+.dynamic-theme-accent-bg {
+  background-color: var(--accent-color);
+}
